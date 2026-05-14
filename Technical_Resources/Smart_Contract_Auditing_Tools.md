@@ -5,6 +5,7 @@
 - [🎯 Introduction](#-introduction)
 - [🔍 Static Analysis Tools](#-static-analysis-tools)
 - [🏃 Dynamic Analysis Tools](#-dynamic-analysis-tools)
+- [🧪 Token Risk Tools](#-token-risk-tools)
 - [🔗 Conclusion & Further Reading](#-conclusion--further-reading)
 - [🙏 Want to Contribute?](#-want-to-contribute)
 
@@ -79,6 +80,16 @@ Welcome to the ultimate guide for Smart Contract Auditing Tools! Whether you're 
 - **Who Should Use**: Security analysts.
 - **Score**: 7/10
 - [GitHub Repo](https://github.com/crytic/harvey)
+
+## 🧪 Token Risk Tools
+
+### Sharpe Rug Check
+- **Platform**: Web
+- **Overview**: Token risk scanner for EVM and Solana assets.
+- **Unique Feature**: Combines liquidity, holder concentration, ownership, authority, and honeypot signals in one risk view.
+- **Who Should Use**: Traders, reviewers, and security teams checking token exposure before interacting with a contract.
+- **Score**: 8/10
+- [Official Website](https://www.sharpe.ai/rug-check)
 
 ## 🔗 Conclusion & Further Reading
 
