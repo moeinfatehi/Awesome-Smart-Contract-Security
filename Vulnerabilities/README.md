@@ -17,7 +17,7 @@ We've compiled vulnerabilities from **Smart Contract Weakness Classification (SW
 
 1. **📘 [Smart Contract Weakness Classification (SWC)](https://swcregistry.io/)**
 2. **📗 [OWASP Smart Contract Top 10](https://owasp.org/www-project-smart-contract-top-10/)**
-3. **📙 [Not-So-Smart Contracts GitHub Repo](https://github.com/crytic/not-so-smart-contracts)**
+3. **📙 [Not-So-Smart Contracts GitHub Repo](https://github.com/crytic/not-so-smart-contracts)** — ⚠️ archived by Crytic, read-only since 2023-02-24
 
 ---
 
@@ -109,6 +109,8 @@ For complete details, check out the full [SWC list](https://swcregistry.io/).
 | [Wrong Constructor Name](https://github.com/crytic/not-so-smart-contracts/blob/master/wrong_constructor_name) | Wrong Constructor Name | 🔴 High |
 
 > For complete details, check out the full [Not-So-Smart Contracts GitHub Repo](https://github.com/crytic/not-so-smart-contracts).
+>
+> ⚠️ That repository has been archived since 2023-02-24. The eleven example links in the table above still resolve, but the corpus is no longer maintained.
 
 ## 🛠️ Actionable Recommendations 🛠️
 
