@@ -39,6 +39,7 @@ Welcome to the ultimate list of courses focusing on Smart Contract Security! Whe
 - **Topics Covered**: Smart Contract Auditing, Formal Verification, and more.
 - **Why**: Trail of Bits is a well-known name in the security industry.
 - **Link**: [Blockchain Security Training](https://www.trailofbits.com/services/blockchain-security-training/)
+- **⚠️ Status**: The linked page now returns 404 — Trail of Bits reorganised its site and has no dedicated training page; the nearest live equivalent is its blockchain services page.
 
 ### SEC554: Blockchain and Smart Contract Security by SANS
 
