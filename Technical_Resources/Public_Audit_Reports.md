@@ -51,6 +51,7 @@ Transparency is key in the world of smart contracts. This section provides a cur
   - **Score**: 7.5/10
   - **Why the Score**: Good for a general overview but not as specialized.
   - [GitHub Repo](https://github.com/ImmuneBytes/Smart-Contract-Audit-Reports)
+  - **⚠️ Status**: No commits since 2023-05-16.
 
 - **decentraland/smart-contract-audits**
   - **Platform**: GitHub
@@ -78,6 +79,7 @@ Transparency is key in the world of smart contracts. This section provides a cur
   - **Score**: 6/10
   - **Why the Score**: Proven track record but not as comprehensive as others.
   - [GitHub Repo](https://github.com/EthereumCommonwealth/Auditing)
+  - **⚠️ Status**: No commits since 2023-09-14.
 
 ## 🔗 Conclusion & Further Reading
 
