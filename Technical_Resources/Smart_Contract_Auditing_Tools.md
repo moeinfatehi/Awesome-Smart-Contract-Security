@@ -37,6 +37,7 @@ Welcome to the ultimate guide for Smart Contract Auditing Tools! Whether you're 
 - **Who Should Use**: Web interface enthusiasts.
 - **Score**: 8/10
 - [Official Website](https://securify.chainsecurity.com/)
+- **⚠️ Status**: ChainSecurity retired the hosted scanner — `securify.chainsecurity.com` no longer resolves (NXDOMAIN).
 
 ### Solhint
 - **Platform**: CLI
@@ -55,6 +56,7 @@ Welcome to the ultimate guide for Smart Contract Auditing Tools! Whether you're 
 - **Who Should Use**: Advanced users.
 - **Score**: 8/10
 - [GitHub Repo](https://github.com/trailofbits/manticore)
+- **⚠️ Status**: Archived by Trail of Bits and read-only since 2026-06-24, but listed here as a live tool.
 
 ### Echidna
 - **Platform**: CLI
@@ -79,6 +81,7 @@ Welcome to the ultimate guide for Smart Contract Auditing Tools! Whether you're 
 - **Who Should Use**: Security analysts.
 - **Score**: 7/10
 - [GitHub Repo](https://github.com/crytic/harvey)
+- **⚠️ Status**: `crytic/harvey` does not exist and never did — Harvey is ConsenSys Diligence's closed-source greybox fuzzer, so this entry invents an open-source home for it.
 
 ## 🔗 Conclusion & Further Reading
 
