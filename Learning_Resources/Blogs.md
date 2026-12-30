@@ -50,24 +50,24 @@ Welcome to the ultimate list of blogs focusing on Smart Contract Security! Wheth
 
 - **About**: A Hackernoon article that breaks down the essentials of smart contract vulnerabilities.
 - **Topics Covered**: Vulnerabilities, Security Risks
-- **Link**: [Understanding Smart Contract Security](https://hackernoon.com/understanding-smart-contract-security-8c632300d887)
+- **Link**: [Understanding Smart Contract Security](https://hackernoon.com/understanding-smart-contract-security-8c632300d887) — ⚠️ the article is gone; the URL now redirects to the HackerNoon home page
 
 ### Smart Contract Vulnerabilities: A Comprehensive Guide
 
 - **About**: A deep dive into smart contract vulnerabilities by Toptal.
 - **Topics Covered**: Vulnerabilities, Security Risks
-- **Link**: [Smart Contract Vulnerabilities: A Comprehensive Guide](https://www.toptal.com/ethereum-smart-contract-security-best-practices)
+- **Link**: [Smart Contract Vulnerabilities: A Comprehensive Guide](https://www.toptal.com/ethereum-smart-contract-security-best-practices) — ⚠️ 404
 
 ## 🌟 Must-Read Articles
 
 - [How to Secure Your Smart Contracts: 6 Solidity Vulnerabilities and how to avoid them](https://blog.openzeppelin.com/the-state-of-smart-contract-upgrades/)
-- [Smart Contract Security Best Practices](https://blog.trailofbits.com/2020/03/16/how-to-prevent-smart-contract-bugs/)
+- [Smart Contract Security Best Practices](https://blog.trailofbits.com/2020/03/16/how-to-prevent-smart-contract-bugs/) — ⚠️ 404
 
 
 ## 📖 Additional Blogs
 
 1. [Sizing Solidity Audits](https://blog.coinfabrik.com/tools/sizing-solidity-audits/)
-2. [Reversing Ethereum Smart Contracts](https://arvanaghi.com/blog/reversing-ethereum-smart-contracts/)
+2. [Reversing Ethereum Smart Contracts](https://arvanaghi.com/blog/reversing-ethereum-smart-contracts/) — ⚠️ the domain has changed hands and the article is gone
 3. [Emin Gün Sirer, professor in Cornell Tech’s IC3 lab focused on blockchain security](http://hackingdistributed.com/)
 4. [Phil Daian, grad student behind KEVM, Hydra, and other Ethereum academic projects](https://pdaian.com/blog/)
 5. [Cybersecurity R&D firm with a blockchain security practice](https://blog.trailofbits.com/)
@@ -75,8 +75,8 @@ Welcome to the ultimate list of blogs focusing on Smart Contract Security! Wheth
 7. [Company blog about security issues and practices within blockchain ecosystem](https://blog.smartdec.net/)
 8. [Solidity Security: Comprehensive list of known attack vectors](https://blog.sigmaprime.io/solidity-security.html)
 9. [Use cryptography in mobile apps the right way](https://blog.oversecured.com/Use-cryptography-in-mobile-apps-the-right-way/)
-10. [Security Risks in Asynchronous Web Servers: When Performance Optimizations Amplify the Impact of Data-Oriented Attacks](https://www.ndss-symposium.org/ndss-paper/security-risks-in-asynchronous-web-servers-when-performance-optimizations-amplify-the-impact-of-data-oriented-attacks/)
-11. [Smart Contract Hacking: Incidents and Prevention](https://www.blockchain-council.org/blockchain/smart-contract-hacking-incidents-and-prevention/)
+10. [Security Risks in Asynchronous Web Servers: When Performance Optimizations Amplify the Impact of Data-Oriented Attacks](https://www.ndss-symposium.org/ndss-paper/security-risks-in-asynchronous-web-servers-when-performance-optimizations-amplify-the-impact-of-data-oriented-attacks/) — ⚠️ 404
+11. [Smart Contract Hacking: Incidents and Prevention](https://www.blockchain-council.org/blockchain/smart-contract-hacking-incidents-and-prevention/) — ⚠️ 404
 
 ## 🔗 Conclusion & Further Reading
 

@@ -42,7 +42,7 @@ Welcome to the ultimate list of talks and podcasts on Smart Contract Security! W
 - **Who Should Listen**: Those interested in staying updated on smart contract security.
 - **Score**: 8/10
 - **Why the Score**: Covers a broad range of topics but is not a dedicated smart contract security podcast.
-- [Listen on Epicenter](https://epicenter.tv/episodes/346/?play=true)
+- [Listen on Epicenter](https://epicenter.tv/episodes/346/?play=true) — ⚠️ 404
 
 ### Web3 Security Podcast Series: Decentralized Insurance with Solace
 
@@ -74,7 +74,7 @@ Welcome to the ultimate list of talks and podcasts on Smart Contract Security! W
 - **Who Should Listen**: Those interested in the broader aspects of smart contracts.
 - **Score**: 6.5/10
 - **Why the Score**: Broad coverage but not specialized in security.
-- [Listen on OwlTail](https://www.owltail.com/podcast/64518-the-smartest-contract/best-episodes)
+- [Listen on OwlTail](https://www.owltail.com/podcast/64518-the-smartest-contract/best-episodes) — ⚠️ the podcast page is gone; the URL now redirects to the OwlTail home page
 
 ### The CLG Podcast
 
