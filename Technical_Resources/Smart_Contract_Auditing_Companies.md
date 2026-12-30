@@ -1,7 +1,3 @@
-Certainly! Here's how the Markdown file for `Smart Contract Auditing Companies` could look, keeping in line with the previous styles:
-
----
-
 # 🛠 Must-Use Smart Contract Auditing Companies 🛠
 
 ## 📚 Table of Contents
@@ -90,7 +86,3 @@ Choosing the right auditing company is crucial for the security of your smart co
 ## 🙏 Want to Contribute?
 
 If you have an auditing company or service that you think should be included, feel free to open a pull request or reach out to us.
-
----
-
-How does that look? 😎
