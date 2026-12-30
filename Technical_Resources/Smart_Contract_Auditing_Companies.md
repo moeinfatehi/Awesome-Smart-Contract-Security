@@ -21,7 +21,7 @@ In the world of smart contracts, security is paramount. This section aims to gui
 - **Who Should Use**: Companies and developers looking for a trusted name in smart contract audits.
 - **Score**: 9/10
 - **Why the Score**: Highly reputable and specializes in smart contract security.
-- [More Info](#)
+- [More Info](https://www.openzeppelin.com/)
 
 ### Trail of Bits
 
@@ -30,7 +30,7 @@ In the world of smart contracts, security is paramount. This section aims to gui
 - **Who Should Use**: Those looking for comprehensive security solutions.
 - **Score**: 8.5/10
 - **Why the Score**: Broad range of services and extensive experience but not solely focused on smart contracts.
-- [More Info](#)
+- [More Info](https://trailofbits.com/)
 
 ### CertiK
 
@@ -39,7 +39,7 @@ In the world of smart contracts, security is paramount. This section aims to gui
 - **Who Should Use**: Companies looking for a full suite of security auditing services.
 - **Score**: 8/10
 - **Why the Score**: Comprehensive services but not as specialized as OpenZeppelin.
-- [More Info](#)
+- [More Info](https://www.certik.com/)
 
 ### Hacken
 
@@ -48,7 +48,7 @@ In the world of smart contracts, security is paramount. This section aims to gui
 - **Who Should Use**: Those looking for specialized penetration testing along with smart contract audits.
 - **Score**: 7.5/10
 - **Why the Score**: Specializes in penetration testing but not as comprehensive in smart contract audits.
-- [More Info](#)
+- [More Info](https://hacken.io/)
 
 ## 📈 Additional Auditing Companies
 
@@ -59,7 +59,7 @@ In the world of smart contracts, security is paramount. This section aims to gui
 - **Who Should Use**: Those looking for a well-rounded auditing service.
 - **Score**: 7/10
 - **Why the Score**: Well-rounded but not as specialized in smart contract audits.
-- [More Info](#)
+- [More Info](https://diligence.security/)
 
 ### Quantstamp
 
@@ -68,7 +68,7 @@ In the world of smart contracts, security is paramount. This section aims to gui
 - **Who Should Use**: Those looking for a proven track record.
 - **Score**: 6.5/10
 - **Why the Score**: Proven track record but not as specialized as others.
-- [More Info](#)
+- [More Info](https://www.quantstamp.com/)
 
 ### Sigma Prime
 
@@ -77,7 +77,7 @@ In the world of smart contracts, security is paramount. This section aims to gui
 - **Who Should Use**: Those looking for a general blockchain audit.
 - **Score**: 6/10
 - **Why the Score**: Offers a range of services but not specialized in smart contract audits.
-- [More Info](#)
+- [More Info](https://sigmaprime.io/)
 
 ## 🔗 Conclusion & Further Reading
 
