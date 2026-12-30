@@ -28,6 +28,7 @@ Welcome to the ultimate list of courses focusing on Smart Contract Security! Whe
 - **Cost**: $800
 - **Topics Covered**: Solidity, Vyper, MythX, and more.
 - **Why**: This course is a comprehensive and practical guide to smart contract security.
+- **⚠️ Status**: ConsenSys Diligence Academy is gone and diligence.security has no bootcamp page, so this entry no longer has a link.
 
 ### Blockchain Security Training by Trail of Bits
 
