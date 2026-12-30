@@ -66,7 +66,6 @@ We've compiled vulnerabilities from **Smart Contract Weakness Classification (SW
 | [SWC-134](https://swcregistry.io/docs/SWC-134) | Message call with hardcoded gas amount | 🟠 Medium |
 | [SWC-135](https://swcregistry.io/docs/SWC-135) | Code With No Effects | 🟢 Low |
 | [SWC-136](https://swcregistry.io/docs/SWC-136) | Unencrypted Private Data On-Chain | 🔴 High |
-| [SWC-137](https://swcregistry.io/docs/SWC-137) | Hardcoded Secrets | 🔴 High |
 
 For complete details, check out the full [SWC list](https://swcregistry.io/).
 
