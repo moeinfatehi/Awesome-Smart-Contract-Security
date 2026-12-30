@@ -26,7 +26,7 @@ Welcome to the ultimate list of blogs focusing on Smart Contract Security! Wheth
 
 - **About**: ConsenSys Diligence is known for its in-depth research and insights into smart contract security.
 - **Topics Covered**: Best Practices, Vulnerability Reports, Security Audits
-- **Link**: [ConsenSys Diligence Blog](https://diligence.consensys.net/blog/)
+- **Link**: [ConsenSys Diligence Blog](https://diligence.security/blog/)
 
 ### Trail of Bits Blog
 
@@ -60,7 +60,6 @@ Welcome to the ultimate list of blogs focusing on Smart Contract Security! Wheth
 
 ## 🌟 Must-Read Articles
 
-- [Understanding Reentrancy Attacks](https://diligence.consensys.net/blog/2019/09/stop-using-low-level-calls/)
 - [How to Secure Your Smart Contracts: 6 Solidity Vulnerabilities and how to avoid them](https://blog.openzeppelin.com/the-state-of-smart-contract-upgrades/)
 - [Smart Contract Security Best Practices](https://blog.trailofbits.com/2020/03/16/how-to-prevent-smart-contract-bugs/)
 
