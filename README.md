@@ -13,6 +13,7 @@
   - [Blogs](./Learning_Resources/Blogs.md)
   - [Books](./Learning_Resources/Books.md)
   - [Courses](./Learning_Resources/Courses.md)
+  - [Incidents & Post-mortems](./Learning_Resources/Incidents_Postmortems.md)
   - [Papers](./Learning_Resources/Papers.md)
 - [🔬 Technical Resources](#-technical-resources)
   - [Audit Contests & Bounties](./Technical_Resources/Audit_Contests_and_Bounties.md)
@@ -72,6 +73,7 @@ From blogs and academic papers to comprehensive books and courses, we've got all
   - **Blogs**: Get insights from industry experts. [Read more](./Learning_Resources/Blogs.md)
   - **Books**: Deep dive into smart contract security. [Read more](./Learning_Resources/Books.md)
   - **Courses**: Structured learning for all levels. [Read more](./Learning_Resources/Courses.md)
+  - **Incidents & Post-mortems**: Learn from what actually broke. [Read more](./Learning_Resources/Incidents_Postmortems.md)
   - **Papers**: Academic research and whitepapers. [Read more](./Learning_Resources/Papers.md)
 
 **Keywords**: Blockchain Education, Smart Contract Courses, Ethereum Development
