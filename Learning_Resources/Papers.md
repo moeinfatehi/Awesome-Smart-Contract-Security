@@ -47,7 +47,7 @@ Welcome to the ultimate list of papers focusing on Smart Contract Security! Whet
 ## 📖 Additional Papers
 
 1. [Securify: Practical Security Analysis of Smart Contracts](https://arxiv.org/abs/1806.01143) - Score: 8/10
-2. [ZEUS: Analyzing Safety of Smart Contracts](https://www.ndss-symposium.org/ndss-paper/zeus-analyzing-safety-of-smart-contracts/) - Score: 7.5/10
+2. [ZEUS: Analyzing Safety of Smart Contracts](https://www.ndss-symposium.org/wp-content/uploads/2018/02/ndss2018_09-1_Kalra_paper.pdf) - Score: 7.5/10
 3. [Vandal: A Scalable Security Analysis Framework for Smart Contracts](https://arxiv.org/abs/1809.03981) - Score: 7/10
 
 ## 🔗 Conclusion & Further Reading
