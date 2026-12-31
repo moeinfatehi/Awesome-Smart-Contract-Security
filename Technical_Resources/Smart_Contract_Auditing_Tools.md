@@ -10,7 +10,7 @@
 
 ## 🎯 Introduction
 
-Welcome to the ultimate guide for Smart Contract Auditing Tools! Whether you're a developer or a security analyst, this guide aims to provide you with a comprehensive list of tools for auditing smart contracts effectively.
+Welcome to the ultimate guide for Smart Contract Auditing Tools! Whether you're a developer or a security analyst, this guide aims to provide you with a comprehensive list of tools for auditing smart contracts effectively. Entries that are no longer maintained carry a **⚠️ Status** note rather than being quietly dropped, so you can still read them with your eyes open.
 
 ## 🔍 Static Analysis Tools
 
@@ -19,8 +19,9 @@ Welcome to the ultimate guide for Smart Contract Auditing Tools! Whether you're 
 - **Overview**: Comprehensive smart contract security analysis.
 - **Unique Feature**: Deep analysis using multiple techniques.
 - **Who Should Use**: Developers looking for in-depth security analysis.
-- **Score**: 9/10
-- [Official Website](https://mythx.io/)
+- **Score**: n/a — no longer available
+- **⚠️ Status**: Discontinued — ConsenSys sunset the MythX suite, and mythx.io now serves only the shutdown notice. Its open-source engine, Mythril, lives on.
+- [Shutdown notice](https://mythx.io/)
 
 ### Slither
 - **Platform**: CLI
@@ -29,14 +30,6 @@ Welcome to the ultimate guide for Smart Contract Auditing Tools! Whether you're 
 - **Who Should Use**: Developers who prefer CLI.
 - **Score**: 8.5/10
 - [GitHub Repo](https://github.com/crytic/slither)
-
-### Securify
-- **Platform**: Web
-- **Overview**: Web-based comprehensive audits.
-- **Unique Feature**: Formal verification methods.
-- **Who Should Use**: Web interface enthusiasts.
-- **Score**: 8/10
-- [Official Website](https://securify.chainsecurity.com/)
 
 ### Solhint
 - **Platform**: CLI
@@ -54,6 +47,7 @@ Welcome to the ultimate guide for Smart Contract Auditing Tools! Whether you're 
 - **Unique Feature**: Deep analysis via symbolic execution.
 - **Who Should Use**: Advanced users.
 - **Score**: 8/10
+- **⚠️ Status**: Archived by Trail of Bits — read-only since 2026, last commit June 2026. Still runs and still worth reading, but no longer maintained.
 - [GitHub Repo](https://github.com/trailofbits/manticore)
 
 ### Echidna
@@ -70,15 +64,8 @@ Welcome to the ultimate guide for Smart Contract Auditing Tools! Whether you're 
 - **Unique Feature**: Easy setup and GUI.
 - **Who Should Use**: Those new to smart contract testing.
 - **Score**: 7/10
-- [Official Website](https://www.trufflesuite.com/ganache)
-
-### Harvey
-- **Platform**: CLI
-- **Overview**: Greybox fuzzer for smart contracts.
-- **Unique Feature**: Efficient fuzzing algorithms.
-- **Who Should Use**: Security analysts.
-- **Score**: 7/10
-- [GitHub Repo](https://github.com/crytic/harvey)
+- **⚠️ Status**: Archived — Truffle Suite has been sunset; the docs now live at archive.trufflesuite.com.
+- [Archived Docs](https://archive.trufflesuite.com/ganache/)
 
 ## 🔗 Conclusion & Further Reading
 
