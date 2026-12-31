@@ -15,6 +15,7 @@
   - [Courses](./Learning_Resources/Courses.md)
   - [Papers](./Learning_Resources/Papers.md)
 - [🔬 Technical Resources](#-technical-resources)
+  - [Audit Contests & Bounties](./Technical_Resources/Audit_Contests_and_Bounties.md)
   - [Public Audit Reports](./Technical_Resources/Public_Audit_Reports.md)
   - [Security Best Practices](./Technical_Resources/Security_Best_Practices.md)
   - [Smart Contract Auditing Companies](./Technical_Resources/Smart_Contract_Auditing_Companies.md)
@@ -82,6 +83,7 @@ From blogs and academic papers to comprehensive books and courses, we've got all
 Get hands-on with our technical guides, best practices, and auditing tools.
 
 - [Check out Technical Resources](./Technical_Resources/README.md)
+  - **Audit Contests & Bounties**: Where most public findings come from now. [Read more](./Technical_Resources/Audit_Contests_and_Bounties.md)
   - **Public Audit Reports**: Learn from real-world audits. [Read more](./Technical_Resources/Public_Audit_Reports.md)
   - **Security Best Practices**: Stay ahead of the curve. [Read more](./Technical_Resources/Security_Best_Practices.md)
   - **Smart Contract Auditing Companies**: Know who to trust. [Read more](./Technical_Resources/Smart_Contract_Auditing_Companies.md)
