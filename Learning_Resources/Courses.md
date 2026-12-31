@@ -20,24 +20,15 @@ Welcome to the ultimate list of courses focusing on Smart Contract Security! Whe
 
 ## 🔥 Must-Take Courses
 
-### Smart Contract Security Bootcamp by ConsenSys Diligence Academy
-
-- **Score**: 9.5/10
-- **Platform**: ConsenSys Diligence Academy
-- **Duration**: 4 weeks
-- **Cost**: $800
-- **Topics Covered**: Solidity, Vyper, MythX, and more.
-- **Why**: This course is a comprehensive and practical guide to smart contract security.
-
-### Blockchain Security Training by Trail of Bits
+### Building Secure Contracts by Trail of Bits
 
 - **Score**: 9/10
-- **Platform**: Trail of Bits
-- **Duration**: 5 days
-- **Cost**: $2000
-- **Topics Covered**: Smart Contract Auditing, Formal Verification, and more.
-- **Why**: Trail of Bits is a well-known name in the security industry.
-- **Link**: [Blockchain Security Training](https://www.trailofbits.com/services/blockchain-security-training/)
+- **Platform**: Self-paced, open source
+- **Duration**: Self-paced
+- **Cost**: Free
+- **Topics Covered**: Secure development guidelines, Slither, Echidna and Medusa fuzzing workshops, Manticore, invariant testing.
+- **Why**: Trail of Bits' own training material, kept current alongside the tools it teaches — this is what replaced the paid course they used to run.
+- **Link**: [Building Secure Contracts](https://secure-contracts.com/)
 
 ### SEC554: Blockchain and Smart Contract Security by SANS
 
