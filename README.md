@@ -153,7 +153,7 @@ Stay up-to-date with the latest additions and updates to this repository.
 
 ## 🙏 Want to Contribute?
 
-We welcome contributions! Feel free to open a pull request or reach out to us. For more details on how to contribute, check out our [Contribution Guidelines](./CONTRIBUTING.md).
+We welcome contributions! Feel free to open a pull request or reach out to us. Before you do, have a look at [what belongs here](./CONTRIBUTING.md#-what-belongs-here) — the list has a stated scope, scores are the maintainer's own, and affiliations need disclosing. For everything else, see the [Contribution Guidelines](./CONTRIBUTING.md).
 
 ---
 
