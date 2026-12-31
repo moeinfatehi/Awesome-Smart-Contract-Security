@@ -46,37 +46,21 @@ Welcome to the ultimate list of blogs focusing on Smart Contract Security! Wheth
 - **Topics Covered**: Best Practices, Vulnerabilities
 - **Link**: [Smart Contract Security Best Practices](https://consensys.github.io/smart-contract-best-practices/)
 
-### Understanding Smart Contract Security
-
-- **About**: A Hackernoon article that breaks down the essentials of smart contract vulnerabilities.
-- **Topics Covered**: Vulnerabilities, Security Risks
-- **Link**: [Understanding Smart Contract Security](https://hackernoon.com/understanding-smart-contract-security-8c632300d887)
-
-### Smart Contract Vulnerabilities: A Comprehensive Guide
-
-- **About**: A deep dive into smart contract vulnerabilities by Toptal.
-- **Topics Covered**: Vulnerabilities, Security Risks
-- **Link**: [Smart Contract Vulnerabilities: A Comprehensive Guide](https://www.toptal.com/ethereum-smart-contract-security-best-practices)
-
 ## 🌟 Must-Read Articles
 
-- [How to Secure Your Smart Contracts: 6 Solidity Vulnerabilities and how to avoid them](https://blog.openzeppelin.com/the-state-of-smart-contract-upgrades/)
-- [Smart Contract Security Best Practices](https://blog.trailofbits.com/2020/03/16/how-to-prevent-smart-contract-bugs/)
+- [The State of Smart Contract Upgrades](https://blog.openzeppelin.com/the-state-of-smart-contract-upgrades/)
 
 
 ## 📖 Additional Blogs
 
 1. [Sizing Solidity Audits](https://blog.coinfabrik.com/tools/sizing-solidity-audits/)
-2. [Reversing Ethereum Smart Contracts](https://arvanaghi.com/blog/reversing-ethereum-smart-contracts/)
-3. [Emin Gün Sirer, professor in Cornell Tech’s IC3 lab focused on blockchain security](http://hackingdistributed.com/)
-4. [Phil Daian, grad student behind KEVM, Hydra, and other Ethereum academic projects](https://pdaian.com/blog/)
-5. [Cybersecurity R&D firm with a blockchain security practice](https://blog.trailofbits.com/)
-6. [Martin Swende, programmer and appsec consultant](http://swende.se/)
-7. [Company blog about security issues and practices within blockchain ecosystem](https://blog.smartdec.net/)
-8. [Solidity Security: Comprehensive list of known attack vectors](https://blog.sigmaprime.io/solidity-security.html)
-9. [Use cryptography in mobile apps the right way](https://blog.oversecured.com/Use-cryptography-in-mobile-apps-the-right-way/)
-10. [Security Risks in Asynchronous Web Servers: When Performance Optimizations Amplify the Impact of Data-Oriented Attacks](https://www.ndss-symposium.org/ndss-paper/security-risks-in-asynchronous-web-servers-when-performance-optimizations-amplify-the-impact-of-data-oriented-attacks/)
-11. [Smart Contract Hacking: Incidents and Prevention](https://www.blockchain-council.org/blockchain/smart-contract-hacking-incidents-and-prevention/)
+2. [Emin Gün Sirer, professor in Cornell Tech’s IC3 lab focused on blockchain security](http://hackingdistributed.com/)
+3. [Phil Daian, grad student behind KEVM, Hydra, and other Ethereum academic projects](https://pdaian.com/blog/)
+4. [Cybersecurity R&D firm with a blockchain security practice](https://blog.trailofbits.com/)
+5. [Martin Swende, programmer and appsec consultant](http://swende.se/)
+6. [Company blog about security issues and practices within blockchain ecosystem](https://blog.smartdec.net/)
+7. [Solidity Security: Comprehensive list of known attack vectors](https://blog.sigmaprime.io/solidity-security.html)
+8. [Use cryptography in mobile apps the right way](https://blog.oversecured.com/Use-cryptography-in-mobile-apps-the-right-way/)
 
 ## 🔗 Conclusion & Further Reading
 
