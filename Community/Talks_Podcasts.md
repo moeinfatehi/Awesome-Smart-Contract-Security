@@ -42,7 +42,7 @@ Welcome to the ultimate list of talks and podcasts on Smart Contract Security! W
 - **Who Should Listen**: Those interested in staying updated on smart contract security.
 - **Score**: 8/10
 - **Why the Score**: Covers a broad range of topics but is not a dedicated smart contract security podcast.
-- [Listen on Epicenter](https://epicenter.tv/episodes/346/?play=true)
+- [Listen on Epicenter](https://epicenter.tv/episode/346-trail-of-bits-the-evolution-of-smart-contract-security)
 
 ### Web3 Security Podcast Series: Decentralized Insurance with Solace
 
@@ -65,16 +65,6 @@ Welcome to the ultimate list of talks and podcasts on Smart Contract Security! W
 - **Score**: 7/10
 - **Why the Score**: Covers the cybersecurity aspect but not solely focused on smart contracts.
 - [Listen on Chainalysis](https://www.chainalysis.com/blog/podcast-ep-47-smart-contract-audits/)
-
-### The Smartest Contract Podcasts
-
-- **Platform**: OwlTail
-- **Overview**: Various episodes discussing architecture and design in smart contracts.
-- **Unique Feature**: Covers a range of topics within smart contracts.
-- **Who Should Listen**: Those interested in the broader aspects of smart contracts.
-- **Score**: 6.5/10
-- **Why the Score**: Broad coverage but not specialized in security.
-- [Listen on OwlTail](https://www.owltail.com/podcast/64518-the-smartest-contract/best-episodes)
 
 ### The CLG Podcast
 

@@ -17,7 +17,7 @@ We've compiled vulnerabilities from **Smart Contract Weakness Classification (SW
 
 1. **📘 [Smart Contract Weakness Classification (SWC)](https://swcregistry.io/)**
 2. **📗 [OWASP Smart Contract Top 10](https://owasp.org/www-project-smart-contract-top-10/)**
-3. **📙 [Not-So-Smart Contracts GitHub Repo](https://github.com/crytic/not-so-smart-contracts)**
+3. **📙 [Not-So-Smart Contracts GitHub Repo](https://github.com/crytic/not-so-smart-contracts)** — ⚠️ archived by Crytic, read-only since 2023
 
 ---
 
@@ -93,6 +93,8 @@ For complete details, check out the full [SWC list](https://swcregistry.io/).
 ### 📙 From Not-So-Smart Contracts GitHub Repo
 
 > The Not-So-Smart Contracts GitHub Repo provides examples of common Ethereum smart contract vulnerabilities. Here's the complete list:
+
+> ⚠️ **This corpus is archived.** Crytic made the repository read-only and its last commit was in February 2023, so the examples predate several years of Solidity. All eleven links below still resolve and the vulnerability classes they illustrate are still real, so they are kept here as reading — just not as a current reference.
 
 | Ref ID | Title | Severity |
 |--------|-------|----------|
