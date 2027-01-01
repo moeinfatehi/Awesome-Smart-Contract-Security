@@ -39,6 +39,23 @@ Welcome to the ultimate guide for Smart Contract Auditing Tools! Whether you're 
 - **Score**: 7.5/10
 - [GitHub Repo](https://github.com/protofire/solhint)
 
+### Heimdall
+- **Platform**: CLI
+- **Overview**: EVM bytecode toolkit — decompiler, disassembler and trace decoder.
+- **Unique Feature**: Reads contracts that were never verified, so you can review bytecode you have no source for.
+- **Who Should Use**: Auditors and incident responders looking at unverified contracts.
+- **Score**: 7.5/10
+- [GitHub Repo](https://github.com/Jon-Becker/heimdall-rs)
+
+### Certora Prover
+- **Platform**: CLI, Cloud
+- **Overview**: Automated formal verification against specifications you write in CVL.
+- **Unique Feature**: Proves properties hold for all inputs rather than sampling them, and the prover itself is now open source.
+- **Who Should Use**: Teams verifying critical invariants, and anyone learning formal methods on real code.
+- **Score**: 8.5/10
+- [GitHub Repo](https://github.com/Certora/CertoraProver)
+- [Documentation](https://docs.certora.com/)
+
 ## 🏃 Dynamic Analysis Tools
 
 ### Manticore
@@ -66,6 +83,31 @@ Welcome to the ultimate guide for Smart Contract Auditing Tools! Whether you're 
 - **Score**: 7/10
 - **⚠️ Status**: Archived — Truffle Suite has been sunset; the docs now live at archive.trufflesuite.com.
 - [Archived Docs](https://archive.trufflesuite.com/ganache/)
+
+### Foundry
+- **Platform**: CLI
+- **Overview**: The Solidity-native development and testing toolkit — `forge` for building and testing, `cast` for chain interaction, `anvil` for a local node.
+- **Unique Feature**: Tests, fuzzing and invariant testing are all written in Solidity, so there is no second language between you and the contract. `anvil` is what people reach for now that Ganache is archived.
+- **Who Should Use**: Everyone. Since 2023 this has become the default assumption about how a Solidity project is tested.
+- **Score**: 9.5/10
+- [Official Website](https://getfoundry.sh/)
+- [GitHub Repo](https://github.com/foundry-rs/foundry)
+
+### Medusa
+- **Platform**: CLI
+- **Overview**: Parallelised, coverage-guided, mutational fuzzer for Solidity, from the same team as Echidna.
+- **Unique Feature**: Runs many workers at once and takes Echidna-style property tests, so it scales to campaigns Echidna would take too long to finish.
+- **Who Should Use**: Anyone already writing invariants who wants more coverage per hour.
+- **Score**: 8.5/10
+- [GitHub Repo](https://github.com/crytic/medusa)
+
+### Wake
+- **Platform**: CLI, VS Code
+- **Overview**: Python-based development and fuzz testing framework with built-in vulnerability detectors.
+- **Unique Feature**: Writes fuzz tests in Python against a typed contract interface, and ships static detectors in the same tool.
+- **Who Should Use**: Teams who would rather test in Python than Solidity.
+- **Score**: 8/10
+- [GitHub Repo](https://github.com/Ackee-Blockchain/wake)
 
 ## 🔗 Conclusion & Further Reading
 

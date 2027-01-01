@@ -13,8 +13,11 @@
   - [Blogs](./Learning_Resources/Blogs.md)
   - [Books](./Learning_Resources/Books.md)
   - [Courses](./Learning_Resources/Courses.md)
+  - [Incidents & Post-mortems](./Learning_Resources/Incidents_Postmortems.md)
   - [Papers](./Learning_Resources/Papers.md)
 - [🔬 Technical Resources](#-technical-resources)
+  - [Audit Contests & Bounties](./Technical_Resources/Audit_Contests_and_Bounties.md)
+  - [New Attack Surfaces](./Technical_Resources/New_Attack_Surfaces.md)
   - [Public Audit Reports](./Technical_Resources/Public_Audit_Reports.md)
   - [Security Best Practices](./Technical_Resources/Security_Best_Practices.md)
   - [Smart Contract Auditing Companies](./Technical_Resources/Smart_Contract_Auditing_Companies.md)
@@ -71,6 +74,7 @@ From blogs and academic papers to comprehensive books and courses, we've got all
   - **Blogs**: Get insights from industry experts. [Read more](./Learning_Resources/Blogs.md)
   - **Books**: Deep dive into smart contract security. [Read more](./Learning_Resources/Books.md)
   - **Courses**: Structured learning for all levels. [Read more](./Learning_Resources/Courses.md)
+  - **Incidents & Post-mortems**: Learn from what actually broke. [Read more](./Learning_Resources/Incidents_Postmortems.md)
   - **Papers**: Academic research and whitepapers. [Read more](./Learning_Resources/Papers.md)
 
 **Keywords**: Blockchain Education, Smart Contract Courses, Ethereum Development
@@ -82,6 +86,8 @@ From blogs and academic papers to comprehensive books and courses, we've got all
 Get hands-on with our technical guides, best practices, and auditing tools.
 
 - [Check out Technical Resources](./Technical_Resources/README.md)
+  - **Audit Contests & Bounties**: Where most public findings come from now. [Read more](./Technical_Resources/Audit_Contests_and_Bounties.md)
+  - **New Attack Surfaces**: Account abstraction, L2s, bridges and MEV. [Read more](./Technical_Resources/New_Attack_Surfaces.md)
   - **Public Audit Reports**: Learn from real-world audits. [Read more](./Technical_Resources/Public_Audit_Reports.md)
   - **Security Best Practices**: Stay ahead of the curve. [Read more](./Technical_Resources/Security_Best_Practices.md)
   - **Smart Contract Auditing Companies**: Know who to trust. [Read more](./Technical_Resources/Smart_Contract_Auditing_Companies.md)

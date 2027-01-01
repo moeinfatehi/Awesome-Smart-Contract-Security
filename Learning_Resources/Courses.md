@@ -40,6 +40,16 @@ Welcome to the ultimate list of courses focusing on Smart Contract Security! Whe
 - **Why**: SANS is a trusted name in cybersecurity training.
 - **Link**: [SEC554 by SANS](https://www.sans.org/cyber-security-courses/blockchain-smart-contract-security/)
 
+### Security, DeFi and Auditing Full Course by Cyfrin
+
+- **Score**: 8.5/10
+- **Platform**: Self-paced, open source
+- **Duration**: Self-paced (long — budget weeks, not days)
+- **Cost**: Free
+- **Topics Covered**: Manual review methodology, Foundry-based testing, fuzzing and invariant testing, formal verification, DeFi protocol review, assembly.
+- **Why**: The most complete free auditing curriculum to appear since this list was written, and it teaches the current toolchain rather than the 2021 one.
+- **Link**: [Course Repository](https://github.com/Cyfrin/security-and-auditing-full-course-s23)
+
 ## 📖 Additional Courses
 
 1. [Smart Contract Security by The Blockchain Academy](https://theblockchainacademy.com/smart-contract-security/)

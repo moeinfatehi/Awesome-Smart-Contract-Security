@@ -4,7 +4,7 @@
 ## 🎯 Executive Summary 🎯
 
 Smart contracts are revolutionizing how we interact with blockchain technology. However, they are not without their risks. This guide provides a comprehensive list of vulnerabilities to help you understand, identify, and mitigate these risks, ensuring the security and success of your blockchain projects. 
-We've compiled vulnerabilities from **Smart Contract Weakness Classification (SWC)**, **OWASP Smart Contract Top 10**, and **Not-So-Smart Contracts GitHub Repo**. Each vulnerability is categorized by its severity and accompanied by a direct link to the original reference.
+We've compiled vulnerabilities from **Smart Contract Weakness Classification (SWC)**, the **OWASP Smart Contract Top 10 (2025)**, and the **Not-So-Smart Contracts GitHub Repo**, with pointers to the maintained standards that have since replaced the older two. Each vulnerability is categorized by its severity and accompanied by a direct link to the original reference.
 
 ## 📈 Why This Matters 📈
 
@@ -15,9 +15,12 @@ We've compiled vulnerabilities from **Smart Contract Weakness Classification (SW
 ## 📚 References 📚
 
 
-1. **📘 [Smart Contract Weakness Classification (SWC)](https://swcregistry.io/)**
-2. **📗 [OWASP Smart Contract Top 10](https://owasp.org/www-project-smart-contract-top-10/)**
+1. **📘 [Smart Contract Weakness Classification (SWC)](https://swcregistry.io/)** — ⚠️ no longer actively maintained; kept here as a classification reference
+2. **📗 [OWASP Smart Contract Top 10 (2025)](https://scs.owasp.org/sctop10/)**
 3. **📙 [Not-So-Smart Contracts GitHub Repo](https://github.com/crytic/not-so-smart-contracts)** — ⚠️ archived by Crytic, read-only since 2023
+4. **📕 [EEA EthTrust Security Levels Specification](https://entethalliance.org/specs/ethtrust-sl/)** — the maintained successor the SWC registry itself points to
+5. **📓 [OWASP Smart Contract Weakness Enumeration (SCWE)](https://scs.owasp.org/SCWE/)**
+6. **📔 [OWASP Smart Contract Security Verification Standard (SCSVS)](https://scs.owasp.org/SCSVS/)**
 
 ---
 
@@ -26,6 +29,8 @@ We've compiled vulnerabilities from **Smart Contract Weakness Classification (SW
 ### 📘 From Smart Contract Weakness Classification (SWC)
 
 > SWC provides a detailed classification of 37 smart contract vulnerabilities. Below is the complete list:
+
+> ⚠️ **The SWC registry is frozen.** Its own front page now reads "this content is no longer actively maintained" and points readers at the EEA EthTrust Security Levels specification for maintained guidance. The 37 entries below are still an accurate classification and the IDs are still widely cited in tool output, so they stay — but check anything current against EthTrust or the OWASP SCWE instead.
 
 | Ref ID | Title | Severity | 
 |--------|-------|----------|
@@ -70,24 +75,24 @@ We've compiled vulnerabilities from **Smart Contract Weakness Classification (SW
 For complete details, check out the full [SWC list](https://swcregistry.io/).
 
 
-### 📗 From OWASP Smart Contract Top 10
+### 📗 From OWASP Smart Contract Top 10 (2025)
 
-> OWASP outlines the top 10 vulnerabilities in smart contracts. Here's the complete rundown:
+> OWASP outlines the top 10 vulnerabilities in smart contracts. This is the 2025 edition, which replaced the 2023 list the earlier version of this page carried — reentrancy dropped from first to fifth, and price oracle manipulation and flash loan attacks arrived:
 
 | Ref ID | Title | Severity | 
 |--------|-------|----------|
-| [SC01:2023](https://owasp.org/www-project-smart-contract-top-10/) | Reentrancy Attacks | 🔴 High |
-| [SC02:2023](https://owasp.org/www-project-smart-contract-top-10/) | Integer Overflow and Underflow | 🔴 High |
-| [SC03:2023](https://owasp.org/www-project-smart-contract-top-10/) | Timestamp Dependence | 🟠 Medium |
-| [SC04:2023](https://owasp.org/www-project-smart-contract-top-10/) | Access Control Vulnerabilities | 🔴 High |
-| [SC05:2023](https://owasp.org/www-project-smart-contract-top-10/) | Front-running Attacks | 🟠 Medium |
-| [SC06:2023](https://owasp.org/www-project-smart-contract-top-10/) | Denial of Service (DoS) Attacks | 🔴 High |
-| [SC07:2023](https://owasp.org/www-project-smart-contract-top-10/) | Logic Errors | 🟠 Medium |
-| [SC08:2023](https://owasp.org/www-project-smart-contract-top-10/) | Insecure Randomness | 🟠 Medium |
-| [SC09:2023](https://owasp.org/www-project-smart-contract-top-10/) | Gas Limit Vulnerabilities | 🟠 Medium |
-| [SC10:2023](https://owasp.org/www-project-smart-contract-top-10/) | Unchecked External Calls | 🔴 High |
+| [SC01:2025](https://scs.owasp.org/sctop10/archive/2025/SC01-AccessControlVulnerabilities/) | Access Control Vulnerabilities | 🔴 High |
+| [SC02:2025](https://scs.owasp.org/sctop10/archive/2025/SC02-PriceOracleManipulation/) | Price Oracle Manipulation | 🔴 High |
+| [SC03:2025](https://scs.owasp.org/sctop10/archive/2025/SC03-LogicErrors/) | Logic Errors | 🟠 Medium |
+| [SC04:2025](https://scs.owasp.org/sctop10/archive/2025/SC04-LackOfInputValidation/) | Lack of Input Validation | 🟠 Medium |
+| [SC05:2025](https://scs.owasp.org/sctop10/archive/2025/SC05-Reentrancy/) | Reentrancy Attacks | 🔴 High |
+| [SC06:2025](https://scs.owasp.org/sctop10/archive/2025/SC06-UncheckedExternalCalls/) | Unchecked External Calls | 🔴 High |
+| [SC07:2025](https://scs.owasp.org/sctop10/archive/2025/SC07-FlashLoanAttacks/) | Flash Loan Attacks | 🔴 High |
+| [SC08:2025](https://scs.owasp.org/sctop10/archive/2025/SC08-IntegerOverUnderFlow/) | Integer Overflow and Underflow | 🟠 Medium |
+| [SC09:2025](https://scs.owasp.org/sctop10/archive/2025/SC09-InsecureRandomness/) | Insecure Randomness | 🟠 Medium |
+| [SC10:2025](https://scs.owasp.org/sctop10/archive/2025/SC10-DenialOfService/) | Denial of Service (DoS) Attacks | 🟠 Medium |
 
-> For complete details, check out the full [OWASP Smart Contract Top 10 list](https://owasp.org/www-project-smart-contract-top-10/).
+> For complete details, check out the full [OWASP Smart Contract Top 10](https://scs.owasp.org/sctop10/). The project also publishes a newer working list at [scs.owasp.org](https://scs.owasp.org/), so check there before citing an edition year.
 
 
 ### 📙 From Not-So-Smart Contracts GitHub Repo

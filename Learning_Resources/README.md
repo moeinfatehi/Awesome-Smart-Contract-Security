@@ -18,6 +18,7 @@ We've organized the resources into various categories for easier navigation:
 - [Papers](./Papers.md): In-depth research for those who like to dive deep.
 - [Courses](./Courses.md): Structured learning for those who prefer a guided experience.
 - [Books](./Books.md): For those who like to learn the old-fashioned way.
+- [Incidents & Post-mortems](./Incidents_Postmortems.md): Real exploits, written up — how the bug classes above actually play out.
 
 ## 🌟 Recommended Learning Path 🌟
 

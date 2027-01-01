@@ -46,6 +46,18 @@ Welcome to the ultimate list of blogs focusing on Smart Contract Security! Wheth
 - **Topics Covered**: Best Practices, Vulnerabilities
 - **Link**: [Smart Contract Security Best Practices](https://consensys.github.io/smart-contract-best-practices/)
 
+### RareSkills
+
+- **About**: Long-form technical writing on Solidity, EVM internals and smart contract security, pitched at people who already write Solidity and want to know what the compiler is actually doing.
+- **Topics Covered**: EVM Internals, Gas Optimisation, Vulnerabilities, Solidity Semantics
+- **Link**: [RareSkills](https://rareskills.io/learn-solidity) and the [smart contract security overview](https://rareskills.io/post/smart-contract-security)
+
+### Solidity Documentation: Security Considerations
+
+- **About**: The language's own security chapter — short, authoritative, and updated with each release, which makes it the one reference here that cannot go stale without the compiler going stale too.
+- **Topics Covered**: Reentrancy, Call Semantics, Arithmetic, Pitfalls
+- **Link**: [Security Considerations](https://docs.soliditylang.org/en/latest/security-considerations.html)
+
 ## 🌟 Must-Read Articles
 
 - [The State of Smart Contract Upgrades](https://blog.openzeppelin.com/the-state-of-smart-contract-upgrades/)

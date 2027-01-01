@@ -3,6 +3,8 @@
 ## 📚 Table of Contents
 
 - [🎯 Introduction](#-introduction)
+- [🏆 Audit Contests & Bounties](#-audit-contests--bounties)
+- [🧭 New Attack Surfaces](#-new-attack-surfaces)
 - [🛠 Smart Contract Auditing Companies](#-smart-contract-auditing-companies)
 - [📜 Public Audit Reports](#-public-audit-reports)
 - [🔍 Smart Contract Auditing Tools](#-smart-contract-auditing-tools)
@@ -13,6 +15,14 @@
 ## 🎯 Introduction
 
 Welcome to the `Technical_Resources` directory! This is your ultimate guide to technical aspects of smart contract security. Whether you're an auditor, a developer, or just someone keen on understanding the nitty-gritty of smart contracts, you're in the right place.
+
+## 🏆 Audit Contests & Bounties
+
+Competitive audits and bug bounties are where most public smart-contract findings now come from. Use them to get your own code reviewed by many eyes at once — or just to read the published findings, which are the best free archive of real vulnerabilities there is. Browse the [Audit Contests & Bounties Section](./Audit_Contests_and_Bounties.md) to get started.
+
+## 🧭 New Attack Surfaces
+
+One chain, one account per user, and a transaction that means what it says — none of those assumptions survived, and each one took its own bug classes with it. Account abstraction, rollup trust models and MEV are collected in the [New Attack Surfaces Section](./New_Attack_Surfaces.md).
 
 ## 🛠 Smart Contract Auditing Companies
 
